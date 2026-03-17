@@ -15,9 +15,9 @@
 
 .arrow {
   display: flex;
-  width: 100%;
+  width: 90%;
   justify-content: flex-end;
-  
+
   li {
     display: flex;
     justify-content:center;
@@ -33,7 +33,7 @@
   }
 
   li:hover svg {
-    fill: #00a2e0; 
+    fill: #00a2e0;
   }
   .arr-right {
     margin-right: 75px;
@@ -43,6 +43,6 @@
     fill: #505254;
   }
   .available svg {
-    fill: #00a2e0; 
+    fill: #00a2e0;
   }
 }

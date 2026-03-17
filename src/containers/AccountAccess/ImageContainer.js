@@ -7,10 +7,10 @@ import { useSelector, useDispatch } from 'react-redux'
 
 // fake data
 const imgName = [
-  'scroll-img01.png',
-  'scroll-img02.png',
-  'scroll-img03.png',
-  'scroll-img04.png'
+    'car_card_01_413x412.png',
+    'car_card_02_413x412.png',
+    'car_card_03_413x412.png',
+    'car_card_04_413x412.png'
 ];
 
 const imgUrl = imgName.map((name) => require(`../../images/${name}`));

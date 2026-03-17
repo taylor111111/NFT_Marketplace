@@ -18,7 +18,7 @@
     "titleCollections": "Jordan Collections",
     "nftName": "Black Red Jordan Sport",
     "balance": "3.12",
-    "collection":"" 
+    "collection":""
   },
   {
     "id":1,
@@ -30,9 +30,9 @@
     "type": "Collection Item",
     "nftCollectionName": "3D Render",
     "titleCollections": "Jordan Collections",
-    "nftName": "White Red Jordan Sport",
+    "nftName": "Black Jordan Sport",
     "balance": "3.12",
-    "collection":"" 
+    "collection":""
   },
   {
     "id":2,
@@ -44,9 +44,9 @@
     "type": "Collection Item",
     "nftCollectionName": "3D Render",
     "titleCollections": "Jordan Collections",
-    "nftName": "White Jordan Sport",
+    "nftName": "White Red Jordan Sport",
     "balance": "3.11",
-    "collection":"" 
+    "collection":""
   },
   {
     "id":3,
@@ -60,6 +60,6 @@
     "titleCollections": "Jordan Collections",
     "nftName": "Black Jordan Sport",
     "balance": "5.33",
-    "collection":"" 
+    "collection":""
   }]
 }

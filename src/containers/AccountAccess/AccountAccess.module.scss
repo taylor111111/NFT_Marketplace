@@ -44,7 +44,7 @@
         display: flex;
         justify-content: flex-start;
         align-items: center;
-        
+
         .ic-search {
           margin-left: 30px;
           background-image: url('../../../public/assets/search.svg');
@@ -83,6 +83,8 @@
       background-size: 100% auto;
       background-repeat: no-repeat;
       opacity: 0.5;
+    }
+    .dynamic-showcase-panel {
 
     }
 
@@ -91,7 +93,7 @@
       position: absolute;
       top: 187px;
       left:0;
-      background-color:#ff000010; 
+      background-color:#ff000010;
       height: 496px;
       width: 100%;
     }

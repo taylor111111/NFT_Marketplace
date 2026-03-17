@@ -26,8 +26,11 @@ export default class AccountAccess extends React.Component {
             </div>
           </div>
           <div className={s.background}/>
-          <ImageContainer/>
-          <AccountSummary/>
+          <div className={s['dynamic-showcase-panel']}>
+            <ImageContainer/>
+            <AccountSummary/>
+          </div>
+
         </div>
       </div>
     );
